@@ -1,0 +1,10 @@
+# Local secrets and IDE/build artifacts
+.env
+application-local.*
+.idea/
+*.iml
+.metadata/
+.DS_Store
+target/
+*.jar
+!mvnw.jar
