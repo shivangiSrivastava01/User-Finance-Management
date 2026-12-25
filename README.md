@@ -27,5 +27,5 @@ Access the Swagger UI
 Import the `User-Finance-Management.postman_collection.json` file in Postman to test the APIs.
 
 ## Test user for notification mail
-- Email: systemtest.email01@gmail.com
+- Email: <test-mailbox-removed>
 - Password: (Shared via Mail)
