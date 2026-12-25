@@ -4,9 +4,7 @@
 Manages Budgets and Expenses for personal finance management. Notifies In case expense exceeds allocated budget
 
 ## Dependency
-Please add below mentioned jar files:
-- jakarta.persistence-api-2.2.3-javadoc.jar
-- javax.jar
+Dependencies are managed by Maven via each service's `pom.xml`; no manual JAR files are required.
 
 ## Setup
 1. Clone the repository.
