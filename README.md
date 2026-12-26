@@ -1,29 +1,26 @@
-# User-Finance-Management-System
+# User Finance Management System
 
-## Description
-Manages Budgets and Expenses for personal finance management. Notifies In case expense exceeds allocated budget
+Personal finance microservices system to manage budgets and expenses, with notifications when an expense exceeds the allocated budget.
 
-## Dependency
-Dependencies are managed by Maven via each service's `pom.xml`; no manual JAR files are required.
+## Services
+- `user-service` (8083) — user creation/management
+- `budget-service` (8080) — budgets
+- `expense-service` (8081) — expenses
+- `notification-service` (8082) — email notifications
+
+## Tech stack
+Java, Spring Boot microservices, Maven, Swagger/OpenAPI, Postman collection included.
 
 ## Setup
 1. Clone the repository.
-2. For each service Navigate to the respective project directory.
-3. Run `mvn spring-boot:run`.
-4. For the Complete system to run, each microservice should be in running state
-5. Post starting services, please proceed with user creation, prior to budget and expense creation.
+2. Configure each service via environment variables (database/mail credentials — never commit secrets).
+3. Start each service from its directory: `mvn spring-boot:run`
+4. Create a user first, then budgets and expenses.
 
+## API docs
+- User: http://localhost:8083/swagger-ui.html
+- Budget: http://localhost:8080/swagger-ui.html
+- Expense: http://localhost:8081/swagger-ui.html
+- Notification: http://localhost:8082/swagger-ui.html
 
-## API Documentation
-Access the Swagger UI 
-- User-Service: `http://localhost:8083/swagger-ui.html`
-- Budget-Service: `http://localhost:8080/swagger-ui.html`
-- Expense-service: `http://localhost:8081/swagger-ui.html`
-- Notification-service: `http://localhost:8082/swagger-ui.html`
-
-## Postman Collection
-Import the `User-Finance-Management.postman_collection.json` file in Postman to test the APIs.
-
-## Test user for notification mail
-- Email: <test-mailbox-removed>
-- Password: (Shared via Mail)
+Import `User-Finance-Management.postman_collection.json` into Postman to test the APIs.
